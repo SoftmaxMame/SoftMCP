@@ -1,0 +1,38 @@
+# --- Shared data (SQLite is runtime state, not source) ---
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# --- Python (softmcp) ---
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Node / Next.js (softnext) ---
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+yarn-*.log*
+.pnpm-debug.log*
+
+# --- Environment ---
+.env
+.env.*
+!.env.example
+
+# --- Editor / OS ---
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Claude Code local settings ---
+.claude/settings.local.json
